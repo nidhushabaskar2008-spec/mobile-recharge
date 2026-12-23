@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile Recharge Details</title>
+</head>
+<body>
+
+    <h2>Mobile Recharge Plan</h2>
+
+    <form action="rechargeResult.jsp" method="post">
+
+        Operator:
+        <select name="operator" required>
+            <option value="Jio">Jio</option>
+            <option value="Airtel">Airtel</option>
+            <option value="Vi">Vi</option>
+            <option value="BSNL">BSNL</option>
+        </select>
+        <br><br>
+
+        Plan 1 Amount:
+        <input type="number" name="amount" min="1" required>
+        <br><br>
+
+        Plan 2 Amount:
+        <input type="number" name="amount" min="1" required>
+        <br><br>
+
+        Plan 3 Amount:
+        <input type="number" name="amount" min="1" required>
+        <br><br>
+
+        Validity:
+        <input type="text" name="validity" required>
+        <br><br>
+
+        Data:
+        <input type="text" name="data" required>
+        <br><br>
+
+        <input type="submit" value="Show Recharge Result">
+
+    </form>
+
+</body>
+</html>
